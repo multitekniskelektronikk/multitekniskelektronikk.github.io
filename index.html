@@ -1,107 +1,245 @@
 <!DOCTYPE html>
-<html lang="nn-NO">
+<html lang="nb-NO">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Solberg Multi-teknisk elektronikk</title>
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css"
+    <title>Multi-teknisk elektronikk | Fredrikstad</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta
+      name="description"
+      content="Lite elektronikkverksted i Fredrikstad. Spørsmål om elektronikk, parabol eller rørinspeksjonsutstyr? Ring og spør."
     />
+    <link rel="canonical" href="https://multi-teknisk.no/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nb_NO" />
+    <meta property="og:site_name" content="Multi-teknisk elektronikk" />
+    <meta property="og:title" content="Multi-teknisk elektronikk | Fredrikstad" />
+    <meta property="og:description" content="Lite elektronikkverksted i Fredrikstad. Spørsmål om elektronikk, parabol eller rørinspeksjonsutstyr? Ring og spør." />
+    <meta property="og:url" content="https://multi-teknisk.no/" />
+    <meta property="og:image" content="https://multi-teknisk.no/assets/deling.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MTE – Multi-teknisk elektronikk" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Multi-teknisk elektronikk",
+  "legalName": "Solberg Multi-teknisk elektronikk",
+  "url": "https://multi-teknisk.no/",
+  "logo": "https://multi-teknisk.no/apple-touch-icon.png",
+  "image": "https://multi-teknisk.no/assets/IMG_4546-1024x618.jpeg",
+  "description": "Lite elektronikkverksted i Fredrikstad. Reparasjon av elektronikk, parabol og rørinspeksjonsutstyr (Rico). Besøk kun etter avtale.",
+  "telephone": "+47 905 36 087",
+  "email": "post@multi-teknisk.no",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Høddalen 2",
+    "postalCode": "1614",
+    "addressLocality": "Fredrikstad",
+    "addressCountry": "NO"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+47 905 36 087",
+    "email": "post@multi-teknisk.no",
+    "contactType": "customer service",
+    "availableLanguage": "nb",
+    "hoursAvailable": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "15:00"
+    }
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Organisasjonsnummer",
+    "value": "933714764"
+  },
+  "knowsAbout": [
+    "Elektronikkreparasjon",
+    "Parabol",
+    "Rørinspeksjonsutstyr"
+  ]
+}
+    </script>
     <link rel="stylesheet" href="./index.css" />
-
-    <link
-      rel="stylesheet"
-      id="foundation-icons-css"
-      href="https://cdnjs.cloudflare.com/ajax/libs/foundicons/3.0.0/foundation-icons.css?ver=2.5.3"
-      media="all"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
-      media="all"
-    />
   </head>
 
   <body>
-    <div class="block front">
-      <img class="logo" src="./assets/MTE-logo-2-hvit-1-1024x584.png" />
-      <div class="buttons">
-        <a href="">Våre tjenester</a>
-        <a href="">Ta kontakt</a>
-        <a href="./utskriftsfiler.html">Utskriftsfiler</a>
+    <header class="block front">
+      <div class="merke">
+        <img
+          class="logo"
+          src="./assets/mte-logo.png"
+          alt="MTE"
+          width="876"
+          height="224"
+        />
+        <p class="firmanavn">Multi-teknisk elektronikk</p>
       </div>
-    </div>
-    <div class="block about">
-      <h2>Om oss</h2>
-      <p>
-        Et verksted med 30 års erfaring med reperasjoner innen for elektronikk.
-      </p>
-      <h2>Våre tjenester</h2>
-      <div class="tjenester">
-        <div class="tjeneste">
-          <i class="fi-camera" aria-hidden="true"></i>
-          <h3>Reparasjon av rørinspeksjonsutstyr</h3>
-          <p>Verksted for Rico</p>
+      <div class="intro">
+        <h1>Spørsmål om elektronikk eller parabol?</h1>
+        <div id="apent">
+          <p class="ring">
+            <a href="tel:+4790536087">Ring 905 36 087</a>
+          </p>
+          <p class="tid">
+            eller <a href="mailto:post@multi-teknisk.no">send e-post</a>
+          </p>
         </div>
-        <div class="tjeneste">
-          <i class="fa-solid fa-satellite-dish" aria-hidden="true"></i>
-
-          <h3>Parabol</h3>
-          <p>Feilsøking og montering av parabol</p>
+        <div id="stengt" hidden>
+          <p class="ring">
+            <a href="mailto:post@multi-teknisk.no">Send e-post</a>
+          </p>
+          <p class="tid luft">
+            Telefon mandag–fredag kl. 9–15<br />
+            <a href="tel:+4790536087">905 36 087</a>
+          </p>
         </div>
       </div>
-    </div>
-    <div class="block kontakt">
-      <h2>Kontakt oss</h2>
-      <div class="personer">
-        <div class="person">
-          <img src="./assets/IMG_4604-kopi-1024x1024.jpeg" />
-          <h3>TOR ERLING</h3>
+    </header>
 
-          <div>
-            <a href="mailto:tor.erling@multi-teknisk.no"
-              >tor.erling@multi-teknisk.no</a
+    <main>
+      <section class="block about">
+        <h2>Om oss</h2>
+        <p>
+          Jeg heter Tor Erling og har reparert elektronikk i
+          <span id="aar">48</span> år, helt siden 1978.
+          Jeg startet firmaet sammen med Magne,
+          og vi jobbet sammen i alle år til han gikk av med pensjon.
+        </p>
+
+        <h2 id="tjenester">Våre tjenester</h2>
+        <div class="tjenester">
+          <div class="tjeneste">
+            <svg class="ikon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="14" width="38" height="26" rx="4" />
+              <path d="M17 14l3-5h8l3 5" />
+              <circle cx="24" cy="27" r="8" />
+            </svg>
+            <h3>Reparasjon av rørinspeksjonsutstyr</h3>
+            <p>Verksted for Rico</p>
+          </div>
+          <div class="tjeneste">
+            <svg class="ikon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M10 14a20 20 0 0 0 24 24z" />
+              <path d="M22 26l10-10" />
+              <circle cx="34" cy="14" r="3" />
+              <path d="M18 34l-6 8h16" />
+            </svg>
+            <h3>Parabol</h3>
+            <p>Feilsøking og montering av parabol</p>
+          </div>
+          <div class="tjeneste">
+            <svg class="ikon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 6a12 12 0 0 0-7 21.7V32h14v-4.3A12 12 0 0 0 24 6z" />
+              <path d="M18 37h12M20 42h8" />
+            </svg>
+            <h3>Annen elektronikk</h3>
+            <p>Det meste som går på strøm. Spør gjerne.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="utskrift" id="utskriftsfiler">
+        <h2>Utskriftsfiler</h2>
+        <p>
+          Jeg deler 3D-filer med små reservedeler og verktøy til
+          rørinspeksjonskamera. Filene er gratis for personlig bruk.
+        </p>
+        <p>
+          <a class="knapp" href="./utskriftsfiler.html">Se utskriftsfilene</a>
+        </p>
+      </section>
+
+      <section class="block kontakt" id="kontakt">
+        <h2>Kontaktinfo</h2>
+        <div class="personer">
+          <div class="person">
+            <img
+              src="./assets/tor-erling-512.jpg"
+              alt="Tor Erling på verkstedet"
+              width="512"
+              height="512"
+              loading="lazy"
+            />
+            <p class="navn">Tor Erling</p>
+            <p>Mobil: <a href="tel:+4790536087">905 36 087</a></p>
+          </div>
+          <div class="person">
+            <img
+              src="./assets/magne-512.jpg"
+              alt="Magne"
+              width="512"
+              height="511"
+              loading="lazy"
+            />
+            <p class="navn">Magne</p>
+            <p>Har pensjonert seg</p>
+          </div>
+        </div>
+        <div class="info">
+          <p class="navn">Solberg Multi-teknisk elektronikk</p>
+          <p>
+            Telefon: <a href="tel:+4790536087">905 36 087</a><br />
+            mandag–fredag kl. 9–15, ellers e-post
+          </p>
+          <p>
+            E-post:
+            <a href="mailto:post@multi-teknisk.no">post@multi-teknisk.no</a>
+          </p>
+          <p>
+            Adresse: Høddalen 2, 1614 Fredrikstad<br />
+            Kun etter avtale.
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=H%C3%B8ddalen%202%2C%201614%20Fredrikstad"
+              >Vis i kart</a
             >
-          </div>
-          <div>
-            Mobil:
-            <a href="tel:90536087">90536087</a>
-          </div>
+          </p>
+          <p>Orgnr: 933 714 764</p>
         </div>
-        <div class="person">
-          <img src="./assets/IMG_4593-kopi-1024x1021.jpeg" />
-          <h3>Magne</h3>
-          <div>Har pansjonert seg</div>
-        </div>
-      </div>
-      <div>
-        <h3>Solberg Multi-teknisk elektronikk</h3>
+      </section>
+    </main>
 
-        <h3>Telefon: <a href="tel:90536087">90536087</a></h3>
+    <script>
+      // Viser e-post som hovedknapp utenfor telefontiden (man–fre kl. 9–15, norsk tid).
+      // Uten JavaScript vises ringeknappen som vanlig.
+      function oppdaterTelefontid() {
+        var deler = new Intl.DateTimeFormat("en-US", {
+          timeZone: "Europe/Oslo",
+          weekday: "short",
+          hour: "numeric",
+          hourCycle: "h23",
+        }).formatToParts(new Date());
+        var dag = deler.find(function (d) { return d.type === "weekday"; }).value;
+        var time = Number(deler.find(function (d) { return d.type === "hour"; }).value);
+        var apent = ["Mon", "Tue", "Wed", "Thu", "Fri"].indexOf(dag) !== -1 && time >= 9 && time < 15;
+        // Test: legg til ?test=apent eller ?test=stengt i adressen
+        var test = new URLSearchParams(location.search).get("test");
+        if (test === "apent") apent = true;
+        if (test === "stengt") apent = false;
+        document.getElementById("apent").hidden = !apent;
+        document.getElementById("stengt").hidden = apent;
+      }
+      // Antall år siden 1978 regnes ut automatisk.
+      try {
+        document.getElementById("aar").textContent = new Date().getFullYear() - 1978;
+      } catch (e) {}
+      try {
+        oppdaterTelefontid();
+        setInterval(oppdaterTelefontid, 60000);
+      } catch (e) {}
+    </script>
 
-        <h3>
-          Epost:
-          <a href="mailto:post@multi-teknisk.no">post@multi-teknisk.no</a>
-        </h3>
-        <h3>Adresse: Høddalen 2, 1614 Fredrikstad</h3>
-        <h3>Orgnr: 933 714 764</h3>
-      </div>
-    </div>
-    <div class="block map">
-      <iframe
-        width="100%"
-        height="800px"
-        src="https://maps.google.com/maps?q=h%C3%B8ddalen%202&t=&z=13&ie=UTF8&iwloc=&output=embed"
-        frameborder="0"
-        scrolling="no"
-        marginheight="0"
-        marginwidth="0"
-      ></iframe>
-    </div>
-
-    <script href="./index.js"></script>
   </body>
 </html>

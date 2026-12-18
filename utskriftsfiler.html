@@ -1,84 +1,70 @@
 <!DOCTYPE html>
-<html lang="nn-NO">
+<html lang="nb-NO">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Utskriftsfiler | Solberg Multi-teknisk elektronikk</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css"
-    />
+    <title>Utskriftsfiler | Multi-teknisk elektronikk</title>
+    <meta name="description" content="Gratis 3D-filer med små reservedeler og verktøy til rørinspeksjonskamera. Gratis for personlig bruk." />
+    <link rel="canonical" href="https://multi-teknisk.no/utskriftsfiler.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Utskriftsfiler | Multi-teknisk elektronikk" />
+    <meta property="og:description" content="Gratis 3D-filer med små reservedeler og verktøy til rørinspeksjonskamera." />
+    <meta property="og:url" content="https://multi-teknisk.no/utskriftsfiler.html" />
+    <meta property="og:image" content="https://multi-teknisk.no/assets/stls/hub-lock/hub-lock.png" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="stylesheet" href="./index.css" />
     <link rel="stylesheet" href="./utskriftsfiler.css" />
   </head>
-  <body>
-    <div class="header">Utskriftsfiler</div>
-    <div class="info-bar">
-      <a href="./index.html" class="back-link">&larr; Tilbake til forsiden</a>
-      <span class="contact-text"
-        >Ønsker du å bestille ferdig printede deler?
-        <a href="mailto:post@multi-teknisk.no">Kontakt oss</a></span
-      >
-    </div>
-    <h2 class="section-title">Tilgjengelige 3D-filer</h2>
-    <div class="shop-items">
-      <div class="shop-item">
-        <img
-          src="./assets/stls/hub-lock/hub-lock.png"
-          alt="Hub Lock"
-          class="shop-preview"
-        />
-        <h3>Hub Lock</h3>
-        <p class="desc">
-          Låser låseringen til vinkel adapteren, mellom Hub og FW 100 traktoren
-        </p>
-        <p class="weight">Vekt: ca 3g</p>
-        <a
-          href="./assets/stls/hub-lock/hub-lock.stl"
-          download
-          class="download-btn"
-          >Last ned STL</a
-        >
-      </div>
+  <body class="utskriftsside">
+    <header class="topp">
+      <a href="./index.html" class="tilbake">&larr; Til forsiden</a>
+      <a href="./index.html"><img class="topplogo" src="./assets/mte-logo.png" alt="MTE, til forsiden" width="876" height="224" /></a>
+      <h1>Utskriftsfiler</h1>
+      <p>Små reservedeler og verktøy til rørinspeksjonskamera. Filene er gratis for personlig bruk.</p>
+    </header>
 
-      <div class="shop-item">
-        <img
-          src="./assets/stls/efa/efa.png"
-          alt="Epoxy Fugepistol Adapter"
-          class="shop-preview"
-        />
-        <h3>Epoxy Fugepistol Adapter</h3>
-        <p class="desc">Adapter for å bruke epoxy(araldite) i fugepistol</p>
-        <p class="weight">Vekt: ca 30g</p>
-        <a href="./assets/stls/efa/efa.stl" download class="download-btn"
-          >Last ned STL</a
-        >
-      </div>
+    <main class="filer">
+      <article class="fil">
+        <img src="./assets/stls/hub-lock/hub-lock-liten.jpg" alt="3D-modell av Hub Lock" width="160" height="160" loading="lazy" />
+        <h2>Hub Lock</h2>
+        <p>Låser låseringen til vinkeladapteren, mellom Hub og FW 100-traktoren.</p>
+        <p class="vekt">Vekt: ca. 3 g</p>
+        <a class="knapp" href="./assets/stls/hub-lock/hub-lock.stl" download>Last ned STL</a>
+      </article>
 
-      <div class="shop-item">
-        <img
-          src="./assets/stls/deksel-5/deksel-5.png"
-          alt="MTE Deksel 5"
-          class="shop-preview"
-        />
-        <h3>MTE Deksel 5</h3>
-        <p class="desc">Deksel med press fit</p>
-        <p class="weight">Vekt: ca 5g</p>
-        <a
-          href="./assets/stls/deksel-5/deksel-5.stl"
-          download
-          class="download-btn"
-          >Last ned STL</a
-        >
-      </div>
+      <article class="fil">
+        <img src="./assets/stls/efa/efa-liten.jpg" alt="3D-modell av Epoxy fugepistol-adapter" width="160" height="160" loading="lazy" />
+        <h2>Epoxy fugepistol-adapter</h2>
+        <p>Adapter for å bruke epoxy (Araldite) i fugepistol.</p>
+        <p class="vekt">Vekt: ca. 30 g</p>
+        <a class="knapp" href="./assets/stls/efa/efa.stl" download>Last ned STL</a>
+      </article>
 
-      <!-- Flere elementer kan legges til her -->
-    </div>
-    <div class="license-bar">
-      <strong>Lisens:</strong> Filene er gratis for personlig bruk. Kommersiell
+      <article class="fil">
+        <img src="./assets/stls/deksel-5/deksel-5-liten.jpg" alt="3D-modell av MTE Deksel 5" width="160" height="160" loading="lazy" />
+        <h2>MTE Deksel 5</h2>
+        <p>Deksel med press fit.</p>
+        <p class="vekt">Vekt: ca. 5 g</p>
+        <a class="knapp" href="./assets/stls/deksel-5/deksel-5.stl" download>Last ned STL</a>
+      </article>
+
+      <!-- Nye filer: kopier en <article class="fil"> over -->
+    </main>
+
+    <section class="bestill">
+      <h2>Vil du heller ha delen ferdig printet?</h2>
+      <p>Send en e-post med hvilken del og hvor mange, så svarer jeg.</p>
+      <a class="knapp" href="mailto:post@multi-teknisk.no?subject=Bestilling%20av%20printet%20del&amp;body=Hei!%0A%0ADel%3A%20%0AAntall%3A%20%0ANavn%3A%20%0AAdresse%3A%20%0A">Send e-post</a>
+    </section>
+
+    <footer class="lisens">
+      <p><strong>Lisens:</strong> Filene er gratis for personlig bruk. Kommersiell
       bruk, videresalg eller modifikasjon for salg er ikke tillatt med mindre
       filene er vesentlig transformert. Forslag til lisens: Creative Commons
-      Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND).
-    </div>
+      Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND).</p>
+      <p><a href="./index.html">Multi-teknisk elektronikk</a> · <a href="tel:+4790536087">905 36 087</a> · <a href="mailto:post@multi-teknisk.no">post@multi-teknisk.no</a></p>
+    </footer>
   </body>
 </html>

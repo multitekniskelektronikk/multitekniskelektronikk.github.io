@@ -1,173 +1,161 @@
-/* utskriftsfiler.css - Custom webshop styling for technical/retro electronics mood */
-body {
-  background: #23272b;
-  font-family: "Segoe UI", Arial, sans-serif;
-  margin: 0;
-  padding: 0 16px;
+/* Utskriftsfiler – samme farger, skrift og knapper som forsiden (index.css) */
+.utskriftsside {
+    background: #faf6e8;
 }
-.header {
-  background: #428bca;
-  color: #fff;
-  padding: 32px 16px 24px 16px;
-  text-align: center;
-  font-size: 2.2em;
-  font-weight: 700;
-  letter-spacing: 2px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+.topp {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url("./assets/IMG_4546-1024x618.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 64px 16px 48px;
 }
-.block {
-  background: #fffbe6;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(66, 139, 202, 0.08);
-  margin: 32px auto;
-  max-width: 900px;
-  padding: 32px 24px;
+
+.topp .tilbake {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
 }
-h2 {
-  color: #428bca;
-  margin-top: 0;
+
+.topp .tilbake:hover {
+    text-decoration: underline;
 }
-.info-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #23272b;
-  color: #fffbe6;
-  padding: 16px 24px;
-  margin: 0 auto 24px auto;
-  max-width: 900px;
-  border-radius: 8px;
-  font-size: 1.1em;
+
+.topplogo {
+    width: min(200px, 50vw);
+    display: block;
+    margin: 0 auto 20px;
 }
-.back-link {
-  color: #428bca;
-  text-decoration: none;
-  font-weight: 600;
+
+.topp h1 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0 0 12px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
 }
-.back-link:hover {
-  color: #d9534f;
+
+.topp p {
+    font-size: 18px;
+    max-width: 520px;
+    margin: 0 auto;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
 }
-.contact-text a {
-  color: #f7c948;
-  text-decoration: underline;
+
+.filer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 16px;
 }
-.section-title {
-  color: #428bca;
-  text-align: center;
-  margin-top: 0;
-  margin-bottom: 24px;
-  font-size: 1.5em;
+
+.fil {
+    background: #fff;
+    border: 1px solid #e6dcc0;
+    border-radius: 8px;
+    padding: 24px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
-.license-bar {
-  background: #2c3440;
-  color: #fffbe6;
-  padding: 16px 24px;
-  margin: 32px auto 0 auto;
-  max-width: 900px;
-  border-radius: 8px;
-  font-size: 1em;
-  border-left: 6px solid #428bca;
-  box-sizing: border-box;
-  clear: both;
+
+.fil img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #e6dcc0;
 }
-.shop-items {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
-  justify-content: center;
-  margin-bottom: 32px;
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0 8px;
+
+.fil h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 16px 0 8px;
 }
-.shop-item {
-  background: #2c3440;
-  border-radius: 8px;
-  box-shadow: 0 1px 8px rgba(66, 139, 202, 0.15);
-  padding: 32px 24px;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: #fffbe6;
-  border: 2px solid #428bca;
-  position: relative;
-  box-sizing: border-box;
+
+.fil p {
+    margin: 0 0 8px;
+    line-height: 1.4;
 }
-.shop-preview {
-  width: 160px;
-  height: 160px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 16px;
-  background: #eaeaea;
-  border: 2px solid #f7c948;
+
+.fil .vekt {
+    color: #6b6250;
+    font-size: 15px;
 }
-.download-btn {
-  background: #f7c948;
-  color: #23272b;
-  padding: 8px 18px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: 600;
-  margin-top: 12px;
-  transition: background 0.2s, color 0.2s;
-  border: none;
-  box-shadow: 0 2px 6px rgba(66, 139, 202, 0.1);
-  cursor: pointer;
+
+.fil .knapp {
+    margin-top: auto;
 }
-.download-btn:hover {
-  background: #d9534f;
-  color: #fffbe6;
+
+.fil .vekt + .knapp {
+    margin-top: 12px;
 }
-.license {
-  font-size: 0.95em;
-  color: #23272b;
-  background: #fffbe6;
-  border-left: 6px solid #428bca;
-  padding-left: 16px;
+
+.bestill {
+    text-align: center;
+    padding: 8px 16px 56px;
 }
-a {
-  color: #428bca;
-  text-decoration: underline;
+
+.bestill h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 8px;
 }
-a:hover {
-  color: #d9534f;
+
+.bestill p {
+    margin: 0 0 20px;
 }
-@media (max-width: 700px) {
-  body {
-    padding: 0 4px;
-  }
-  .shop-items {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-    padding: 0 2px;
-  }
-  .shop-item {
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-    padding: 16px 8px;
-  }
-  .block {
-    padding: 16px 8px;
-  }
-  .header {
-    font-size: 1.3em;
-    padding: 18px 8px 12px 8px;
-  }
-  .info-bar,
-  .license-bar {
-    padding: 12px 4px;
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .section-title {
-    font-size: 1.1em;
-  }
+
+.lisens {
+    background: #fff;
+    border-top: 1px solid #e6dcc0;
+    padding: 24px 16px 32px;
+    font-size: 14px;
+    color: #4a4230;
+}
+
+.lisens p {
+    max-width: 760px;
+    margin: 0 auto 10px;
+}
+
+.lisens a {
+    color: var(--lenke);
+}
+
+@media (max-width: 599px) {
+    .topp {
+        padding: 56px 16px 36px;
+    }
+    .topp h1 {
+        font-size: 32px;
+    }
+    .filer {
+        padding: 32px 16px;
+    }
+    .bestill .knapp {
+        display: block;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+}
+
+.fil p {
+    text-align: center;
+}
+
+@media (max-width: 599px) {
+    .topp {
+        padding-top: 52px;
+    }
+    .topp .tilbake {
+        top: 14px;
+    }
 }
